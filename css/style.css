@@ -1,0 +1,72 @@
+
+#page{
+    width: fit-content;
+    height: fit-content;
+    background-color: blanchedalmond;
+}
+.sideBar{
+    padding: 25px;
+    width: 200px;
+    background-color: cadetblue;
+    box-shadow: 0 0 10px black;
+}
+.sideBar h1{
+    color: floralwhite;
+      font-family: "Pacifico", cursive;
+      font-size: 50px;
+}
+.sideBar ul li{
+    list-style: none;
+    margin-block: 10px;
+}
+.sideBar ul li a{
+    text-decoration: none;
+    color: darkorange;
+}
+.sideBar span{
+    color: brown;
+    font-size: 20px;
+}
+.content{
+    width: 89%;
+}
+.box-img{
+height: 200px;
+}
+#loading{
+    height: 100dvh;
+    background-color: cadetblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+.loader {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            position: relative;
+            transform:rotate(45deg);
+            background: #fff;
+          }
+          .loader::before {
+            content: "";
+            box-sizing: border-box;
+            position: absolute;
+            inset: 0px;
+            border-radius: 50%;
+            border:24px solid #FF3D00;
+            animation: prixClipFix 2s infinite linear;
+          }
+
+          @keyframes prixClipFix {
+              0%   {clip-path:polygon(50% 50%,0 0,0 0,0 0,0 0,0 0)}
+              25%  {clip-path:polygon(50% 50%,0 0,100% 0,100% 0,100% 0,100% 0)}
+              50%  {clip-path:polygon(50% 50%,0 0,100% 0,100% 100%,100% 100%,100% 100%)}
+              75%  {clip-path:polygon(50% 50%,0 0,100% 0,100% 100%,0 100%,0 100%)}
+              100% {clip-path:polygon(50% 50%,0 0,100% 0,100% 100%,0 100%,0 0)}
+          }
+      
